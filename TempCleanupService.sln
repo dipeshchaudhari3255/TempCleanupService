@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TempCleanupService", "TempCleanupService.csproj", "{C4FDF1CC-A04E-E489-E970-F2EE5B9EA31C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C4FDF1CC-A04E-E489-E970-F2EE5B9EA31C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C4FDF1CC-A04E-E489-E970-F2EE5B9EA31C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C4FDF1CC-A04E-E489-E970-F2EE5B9EA31C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C4FDF1CC-A04E-E489-E970-F2EE5B9EA31C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {557B3F21-D6DD-472E-8809-FABCE99B88A9}
+	EndGlobalSection
+EndGlobal
